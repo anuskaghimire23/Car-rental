@@ -1,4 +1,9 @@
+
+import 'package:car_rental_system/Reset.dart';
 import 'package:car_rental_system/Signuppage.dart';
+import 'package:car_rental_system/Verification.dart';
+import 'package:car_rental_system/forgetpassword.dart';
+import 'package:car_rental_system/homepage.dart';
 import 'package:car_rental_system/loginpage.dart';
 import 'package:car_rental_system/onboarding.dart';
 
@@ -25,12 +30,22 @@ class RouteGenerator {
   static Route<dynamic> generateRoute(RouteSettings settings) {
     switch (settings.name) {
       case Routes.loginRoute:
-        return MaterialPageRoute(builder: (_) => const Login());
+        return MaterialPageRoute(builder: (_) => const Loginpage());
         case Routes.signupRoute:
         return MaterialPageRoute(builder: (_) => const Signuppage());
 
         case Routes.onboardingRoute:
         return MaterialPageRoute(builder:(_) => const Onboarding());
+        case Routes.ForgetpasswordRoute:
+        return MaterialPageRoute(builder: (_)=> const Forgetpassword());
+        case Routes.VerificationRoute:
+        return MaterialPageRoute(builder: (_)=> const Verification());
+        case Routes.ResetRoute:
+        return MaterialPageRoute(builder: (_)=> const Reset());
+        case Routes.HomepageRoute:
+        return MaterialPageRoute(builder: (_)=> const Homepage());
+
+
       default:
         return MaterialPageRoute(
             builder: (_) => Scaffold(

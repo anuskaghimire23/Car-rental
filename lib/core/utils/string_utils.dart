@@ -17,10 +17,17 @@ const String  accountstr="Don't have an account?";
 const String loginstr="Log In";
 const String acceptancestr="I agree with Terms and conditions";
 const String acceptance="Terms and conditions";
-const String forget_passwordstr="Forget password?";
-const String forget_password="Forget password";
+const String forgetpasswordstr="Forget password?";
+const String forgetpassstr="Forget password";
+
+
 const String checkbox="Remember me";
 const String linkstr="send code";
 const String  snackBarstr= "Email and password must be the same!";
+const String verifystr="Verify Account";
+const String otpstr ="Don't receive OTP ?";
+const String resendstr ="Resend Code";
+const String locationstr ="Location";
+const String countrystr ="New York,USA";
 
 
