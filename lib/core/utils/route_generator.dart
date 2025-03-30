@@ -2,6 +2,7 @@
 import 'package:car_rental_system/Reset.dart';
 import 'package:car_rental_system/Signuppage.dart';
 import 'package:car_rental_system/Verification.dart';
+import 'package:car_rental_system/carDetails.dart';
 import 'package:car_rental_system/forgetpassword.dart';
 import 'package:car_rental_system/homepage.dart';
 import 'package:car_rental_system/loginpage.dart';
@@ -44,6 +45,8 @@ class RouteGenerator {
         return MaterialPageRoute(builder: (_)=> const Reset());
         case Routes.HomepageRoute:
         return MaterialPageRoute(builder: (_)=> const Homepage());
+        case Routes.carDetailsRoute:
+        return MaterialPageRoute(builder: (_)=> const Cardetails());
 
 
       default:

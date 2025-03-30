@@ -28,6 +28,6 @@ const String verifystr="Verify Account";
 const String otpstr ="Don't receive OTP ?";
 const String resendstr ="Resend Code";
 const String locationstr ="Location";
-const String countrystr ="New York,USA";
+const String Location ="New York,USA";
 
 

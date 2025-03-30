@@ -1,3 +1,4 @@
+import 'package:car_rental_system/carDetails.dart';
 import 'package:car_rental_system/homepage.dart';
 
 class Routes {
@@ -9,5 +10,6 @@ class Routes {
  static const VerificationRoute = "/verification";
  static const ResetRoute = "/reset";
  static const HomepageRoute = "/homepage";
+ static const carDetailsRoute = "/homepage";
 
 }
