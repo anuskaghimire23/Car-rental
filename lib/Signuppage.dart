@@ -1,11 +1,11 @@
 import 'package:car_rental_system/core/utils/color_utils.dart';
 import 'package:car_rental_system/core/utils/route_const.dart';
 import 'package:car_rental_system/core/utils/route_generator.dart';
+import 'package:car_rental_system/core/utils/spin_kit.dart';
 import 'package:car_rental_system/core/utils/string_utils.dart';
 import 'package:car_rental_system/wigets/custom_Textformfield.dart';
 import 'package:car_rental_system/wigets/custombutton.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 
 class Signuppage extends StatefulWidget {
@@ -18,12 +18,19 @@ class Signuppage extends StatefulWidget {
 class _SignuppageState extends State<Signuppage> {
   String? name, email, password;
   bool showPassword = false;
+  bool loader=false;
   final _formKey = GlobalKey<FormState>();
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: SafeArea(
+      body: Stack(children: [
+        ui(),
+        loader? Loader.backdropFilter(context) :const SizedBox()
+      ],)
+    );
+  }
+ui()=>SafeArea(
         child: SingleChildScrollView(
           child: Form(
             key: _formKey,
@@ -90,21 +97,34 @@ class _SignuppageState extends State<Signuppage> {
                     ),
                     onPressed: () async {
                       if (_formKey.currentState!.validate()) {
+                        setState(() {
+                          loader=true;
+                        });
+                        
+                        
+                       
                         var data = {
                           "name": name,
                           "email": email,
                           "password": password
                         };
                         try {
+                          
                           FirebaseFirestore firestore =
                               FirebaseFirestore.instance;
                           await firestore.collection("Carrental").add(data);
+                          setState(() {
+                          loader=false;
+                        });
                           ScaffoldMessenger.of(context).showSnackBar(
                             SnackBar(content: Text("Signup Successfull")),
                           );
                           RouteGenerator.navigateToPage(
                               context, Routes.loginRoute);
                         } catch (e) {
+                          setState(() {
+                          loader=false;
+                        });
                           ScaffoldMessenger.of(context).showSnackBar(
                             SnackBar(content: Text("Failed!")),
                           );
@@ -151,7 +171,5 @@ class _SignuppageState extends State<Signuppage> {
             ),
           ),
         ),
-      ),
-    );
-  }
+      );
 }

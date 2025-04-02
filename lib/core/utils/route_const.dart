@@ -1,5 +1,3 @@
-import 'package:car_rental_system/carDetails.dart';
-import 'package:car_rental_system/homepage.dart';
 
 class Routes {
   static const loginRoute = "/login";
@@ -9,7 +7,13 @@ class Routes {
   static const ForgetpasswordRoute ="/forgetpasswordRoute";
  static const VerificationRoute = "/verification";
  static const ResetRoute = "/reset";
- static const HomepageRoute = "/homepage";
- static const carDetailsRoute = "/homepage";
+ static const HomepageRoute = "/Homepage";
+ static const carDetailsRoute = "/Cardetails";
+ static const SelectdateRoute = "/selectdate";
+ 
+  static const PayementRoute = "/payement";
+  static const BillingRoute = "/billing";
+  static const DateSelectionRoute = "/dateselection";
+
 
 }

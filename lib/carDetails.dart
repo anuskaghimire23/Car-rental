@@ -128,10 +128,10 @@ class _CardetailsState extends State<Cardetails> {
                   ),
                 ],
               ),
-              Row(
+              const Row(
                 children: [
                   Padding(
-                    padding: const EdgeInsets.all(8.0),
+                    padding: EdgeInsets.all(8.0),
                     child: Text(
                      " Description",
                       style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
@@ -139,8 +139,8 @@ class _CardetailsState extends State<Cardetails> {
                   ),
                 ],
               ),
-              Padding(
-                padding: const EdgeInsets.all(6.0),
+              const Padding(
+                padding: EdgeInsets.all(6.0),
                 child: Column(
                   children: [
                     Text(
@@ -150,8 +150,8 @@ class _CardetailsState extends State<Cardetails> {
                   ],
                 ),
               ),
-              Padding(
-                padding: const EdgeInsets.all(10.0),
+              const Padding(
+                padding: EdgeInsets.all(10.0),
                 child: Row(
                   children: [
                     Expanded(child: Divider()),
@@ -161,7 +161,7 @@ class _CardetailsState extends State<Cardetails> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
-                  Column(
+                  const Column(
                     children: [
                     Text(
                   "Price\n\$88/day",
