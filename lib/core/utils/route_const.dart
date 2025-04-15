@@ -14,6 +14,7 @@ class Routes {
   static const PayementRoute = "/payement";
   static const BillingRoute = "/billing";
   static const DateSelectionRoute = "/dateselection";
+  static const searchRoute="/searchpage";
 
 
 }

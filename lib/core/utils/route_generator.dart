@@ -11,6 +11,7 @@ import 'package:car_rental_system/loginpage.dart';
 import 'package:car_rental_system/onboarding.dart';
 
 import 'package:car_rental_system/core/utils/route_const.dart';
+import 'package:car_rental_system/searchpage.dart';
 
 import 'package:flutter/material.dart';
 
@@ -54,6 +55,9 @@ class RouteGenerator {
         return MaterialPageRoute(builder: (_) => const Billing());
       case Routes.DateSelectionRoute:
         return MaterialPageRoute(builder: (_) => const DateSelection());
+
+ case Routes.searchRoute:
+        return MaterialPageRoute(builder: (_) => Searchpage(query: '',));
 
       default:
         return MaterialPageRoute(
