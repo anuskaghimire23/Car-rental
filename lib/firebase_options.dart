@@ -17,10 +17,7 @@ import 'package:flutter/foundation.dart'
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      throw UnsupportedError(
-        'DefaultFirebaseOptions have not been configured for web - '
-        'you can reconfigure this by running the FlutterFire CLI again.',
-      );
+      return web;
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
@@ -59,4 +56,14 @@ class DefaultFirebaseOptions {
     projectId: 'car-rental-42e67',
     storageBucket: 'car-rental-42e67.firebasestorage.app',
   );
+
+  static const FirebaseOptions web = FirebaseOptions(
+    apiKey: 'AIzaSyA--J0I_GpjOC2FNwMzOZa7yF2wJHhGKNU',
+    appId: '1:1064107320574:web:d4e7d7d715e1657c7ff1af',
+    messagingSenderId: '1064107320574',
+    projectId: 'car-rental-42e67',
+    authDomain: 'car-rental-42e67.firebaseapp.com',
+    storageBucket: 'car-rental-42e67.firebasestorage.app',
+  );
+
 }
